@@ -1,0 +1,18 @@
+PATRIMONIO DE CHINAMECA - SITIO WEB (Etapa 4)
+
+VER EN SU COMPUTADORA
+Descomprima todo el archivo y abra index.html.
+
+PUBLICAR PARA TENER UN ENLACE (la entrega lo exige)
+Opción A, Netlify:
+  1. Entre a https://app.netlify.com/drop
+  2. Arrastre la carpeta "sitio-chinameca" completa.
+  3. Cree una cuenta gratuita y guarde el sitio para que el enlace no se pierda.
+Opción B, GitHub Pages:
+  1. Cree un repositorio público y suba el CONTENIDO de la carpeta (index.html debe quedar en la raíz).
+  2. En Settings > Pages elija "Deploy from a branch", rama main, carpeta / (root).
+Después, abra el enlace en un celular para comprobarlo.
+
+PÁGINAS
+index.html, fichas.html, ficha-ausoles.html, ficha-iglesia.html,
+conservacion.html, campo.html, fuentes.html
